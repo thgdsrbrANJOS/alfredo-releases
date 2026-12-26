@@ -1,9 +1,27 @@
 # Alfredo
 
-O mordomo da casa: um bot de música para o seu servidor do Discord, com um
-painel para Windows que liga, comanda e atualiza o bot.
+O mordomo da casa: um bot de música para o seu servidor do Discord que roda
+no seu próprio PC, de graça, sem anúncios e sem limites, com um painel para
+Windows que liga, comanda e atualiza o bot.
 
-**[Português](#baixar) · [English](#download)**
+**[Português](#um-bot-que-roda-no-seu-pc) · [English](#a-bot-that-runs-on-your-pc)**
+
+## Um bot que roda no seu PC
+
+O Alfredo não é um bot hospedado por terceiros que você convida para o
+servidor: **ele roda na sua máquina**, com o seu próprio bot do Discord.
+
+| Vantagem | Como funciona |
+| --- | --- |
+| 💸 **De graça, de verdade** | Sem plano premium, sem assinatura, sem recurso trancado. |
+| 🎶 **Várias plataformas** | YouTube, YouTube Music, Spotify e SoundCloud no mesmo bot, na mesma fila. |
+| ⏯️ **Sem interrupções** | Sem anúncio entre as músicas, sem "vote para continuar", sem limite de tempo por sessão. |
+| ♾️ **Ilimitado** | Toque o quanto quiser, pelo tempo que quiser: o único limite é o seu PC estar ligado. |
+| 🪟 **Discord fechado? Tanto faz** | Não é preciso deixar o Discord aberto no PC que hospeda; o pessoal pede música pelo celular, pelo PC ou pelo painel. |
+
+> **Basta o PC do host estar ligado e com internet.** Ligando em Ajustes
+> "Abrir o painel junto com o Windows, minimizado" e "Ligar o Alfredo ao abrir
+> o painel", ele entra em serviço sozinho assim que o computador liga.
 
 ## Baixar
 
@@ -20,6 +38,23 @@ conferem.
 
 Aqui ficam só os instaladores e as notas de cada versão. O código-fonte é
 aberto, sob a licença MIT: **[thgdsrbrANJOS/alfredo](https://github.com/thgdsrbrANJOS/alfredo)**.
+
+## A bot that runs on your PC
+
+Alfredo isn't a third-party hosted bot you invite to your server: **it runs on
+your machine**, with your own Discord bot. It's free, ad-free and unlimited.
+
+| Advantage | How it works |
+| --- | --- |
+| 💸 **Truly free** | No premium plan, no subscription, no locked features. |
+| 🎶 **Many platforms** | YouTube, YouTube Music, Spotify and SoundCloud in the same bot, in the same queue. |
+| ⏯️ **No interruptions** | No ads between songs, no "vote to keep playing", no session time limit. |
+| ♾️ **Unlimited** | Play as much as you want, for as long as you want: the only limit is your PC being on. |
+| 🪟 **Discord closed? Doesn't matter** | The Discord app doesn't need to be open on the host PC; everyone can request songs from their phone, their PC or the panel. |
+
+> **All it takes is the host PC being on and online.** Turn on "Open the panel
+> with Windows, minimized" and "Start Alfredo when the panel opens" in
+> Settings, and he goes on duty by himself as soon as the computer boots.
 
 ## Download
 
